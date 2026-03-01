@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lost Worlds Institute — Preserving Endangered Languages</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌍</text></svg>">
+</head>
+<body>
+
+<!-- ══ NAVIGATION ══ -->
+<nav class="nav">
+  <a href="index.html" class="nav__brand">
+    <div class="nav__symbol">𓃭</div>
+    <div>
+      <div class="nav__name">Lost Worlds Institute</div>
+      <div class="nav__tagline">Endangered Language Preservation</div>
+    </div>
+  </a>
+  <button class="nav__toggle" aria-label="Toggle navigation">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav__links">
+    <a href="index.html" class="active">Home</a>
+    <a href="about.html">About</a>
+    <a href="mission.html">Mission</a>
+    <a href="events.html">Events</a>
+    <a href="resources.html">Resources</a>
+    <a href="impact.html">Impact</a>
+    <a href="https://www.lostworldsmag.com" target="_blank" rel="noopener">Magazine ↗</a>
+    <a href="mailto:contact@lostworldsinstitute.org" class="nav__cta">Get Involved</a>
+  </ul>
+</nav>
+
+<!-- ══ HERO ══ -->
+<section class="hero">
+  <div class="hero__grid-bg"></div>
+  <div class="hero__inner">
+    <div class="hero__text">
+      <span class="eyebrow">Youth-Led · Non-Profit · Est. 2024</span>
+      <h1 class="hero__title">Voices that must <em>never</em> be lost</h1>
+      <p class="hero__subtitle">
+        The Lost Worlds Institute is a youth-led organization dedicated to preserving and revitalizing endangered languages — documenting the cultures, peoples, and tongues on the edge of silence.
+      </p>
+      <div class="hero__actions">
+        <a href="mission.html" class="btn btn--primary">Our Mission</a>
+        <a href="about.html" class="btn btn--outline">Get Involved</a>
+      </div>
+    </div>
+    <div class="hero__panel">
+      <h3>12 Languages Initiative</h3>
+      <div class="lang-pills">
+        <span class="lang-pill">Chamicuro</span>
+        <span class="lang-pill">Taa</span>
+        <span class="lang-pill">Yuchi</span>
+        <span class="lang-pill">Warlpiri</span>
+        <span class="lang-pill">Serrano</span>
+        <span class="lang-pill">Manx</span>
+        <span class="lang-pill">Wampanoag</span>
+        <span class="lang-pill">Cherokee</span>
+        <span class="lang-pill">Coptic</span>
+        <span class="lang-pill">Akkadian</span>
+        <span class="lang-pill">W. Aramaic</span>
+        <span class="lang-pill">Muscogee</span>
+      </div>
+      <p style="font-size:0.82rem;color:rgba(255,255,255,0.55);line-height:1.7;font-family:var(--font-mono);">
+        From the Americas to the Middle East — preserving the full breadth of human expression.
+      </p>
+      <div class="hero__stat-row">
+        <div class="hero__stat">
+          <span class="hero__stat-num">12</span>
+          <span class="hero__stat-label">Languages</span>
+        </div>
+        <div class="hero__stat">
+          <span class="hero__stat-num">2</span>
+          <span class="hero__stat-label">Extinct Languages</span>
+        </div>
+        <div class="hero__stat">
+          <span class="hero__stat-num">100+</span>
+          <span class="hero__stat-label">Youth Researchers</span>
+        </div>
+        <div class="hero__stat">
+          <span class="hero__stat-num">∞</span>
+          <span class="hero__stat-label">Voices Preserved</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SCROLLING BANNER ══ -->
+<div class="banner-strip">
+  <div class="banner-strip__track">
+    <span>Chamicuro — Peru</span>
+    <span>Taa — Botswana & Namibia</span>
+    <span>Yuchi — Oklahoma, USA</span>
+    <span>Warlpiri — Australia</span>
+    <span>Serrano — California, USA</span>
+    <span>Manx — Isle of Man</span>
+    <span>Wampanoag — Massachusetts, USA</span>
+    <span>Cherokee — Oklahoma & NC</span>
+    <span>Coptic — Egypt</span>
+    <span>Akkadian — Ancient Mesopotamia</span>
+    <span>Western Aramaic — Syria</span>
+    <span>Muscogee — Oklahoma, USA</span>
+    <!-- duplicate for loop -->
+    <span>Chamicuro — Peru</span>
+    <span>Taa — Botswana & Namibia</span>
+    <span>Yuchi — Oklahoma, USA</span>
+    <span>Warlpiri — Australia</span>
+    <span>Serrano — California, USA</span>
+    <span>Manx — Isle of Man</span>
+    <span>Wampanoag — Massachusetts, USA</span>
+    <span>Cherokee — Oklahoma & NC</span>
+    <span>Coptic — Egypt</span>
+    <span>Akkadian — Ancient Mesopotamia</span>
+    <span>Western Aramaic — Syria</span>
+    <span>Muscogee — Oklahoma, USA</span>
+  </div>
+</div>
+
+<!-- ══ WHAT WE DO ══ -->
+<section class="section" style="background:var(--cream);">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="eyebrow">Our Work</span>
+      <h2>What We Do</h2>
+      <div class="divider"></div>
+      <p>Through documentation, scholarship, and community engagement, we work to ensure that no language — no matter how few speakers remain — fades without a record.</p>
+    </div>
+    <div class="card-grid">
+      <div class="card fade-up">
+        <div class="card__body">
+          <div class="card__icon">📜</div>
+          <div class="card__title">Language Documentation</div>
+          <p class="card__text">We build comprehensive linguistic records — phonetics, morphology, syntax, and oral traditions — creating resources that future scholars and communities can use to learn and revitalize.</p>
+        </div>
+        <div class="card__footer">
+          <a href="resources.html" class="card__link">Explore resources →</a>
+        </div>
+      </div>
+      <div class="card fade-up">
+        <div class="card__body">
+          <div class="card__icon">🎓</div>
+          <div class="card__title">Youth Researchers</div>
+          <p class="card__text">High school and undergraduate students join our research program to investigate, write, and publish alongside professional scholars — building skills while preserving cultures.</p>
+        </div>
+        <div class="card__footer">
+          <a href="about.html" class="card__link">Join the team →</a>
+        </div>
+      </div>
+      <div class="card fade-up">
+        <div class="card__body">
+          <div class="card__icon">📰</div>
+          <div class="card__title">LWI Magazine</div>
+          <p class="card__text">Our student-run publication features articles on native groups, language updates, and cultural stories — making endangered language scholarship accessible to all.</p>
+        </div>
+        <div class="card__footer">
+          <a href="https://www.lostworldsmag.com" target="_blank" class="card__link">Read the magazine →</a>
+        </div>
+      </div>
+      <div class="card fade-up">
+        <div class="card__body">
+          <div class="card__icon">🎙️</div>
+          <div class="card__title">Scholar Forums</div>
+          <p class="card__text">We host Students × Scholars forums where learners connect directly with field linguists, native speakers, and cultural experts to deepen understanding and collaboration.</p>
+        </div>
+        <div class="card__footer">
+          <a href="events.html" class="card__link">View events →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ 12 LANGUAGES ══ -->
+<section class="section" style="background:var(--parchment);">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="eyebrow">Current Focus</span>
+      <h2>The 12 Languages Initiative</h2>
+      <div class="divider"></div>
+      <p>Our first major project focuses on twelve languages in various states of endangerment — two of which are entirely extinct. Each represents a unique worldview and cultural heritage.</p>
+    </div>
+    <div class="lang-grid fade-up">
+      <div class="lang-cell">
+        <div class="lang-cell__name">Chamicuro</div>
+        <div class="lang-cell__detail">Peru · Amazonian</div>
+        <span class="lang-cell__status status--critically">Critically Endangered</span>
+      </div>
+      <div class="lang-cell">
+        <div class="lang-cell__name">Taa (!Xóõ)</div>
+        <div class="lang-cell__detail">Botswana & Namibia</div>
+        <span class="lang-cell__status status--endangered">Endangered</span>
+      </div>
+      <div class="lang-cell">
+        <div class="lang-cell__name">Yuchi</div>
+        <div class="lang-cell__detail">Oklahoma, USA</div>
+        <span class="lang-cell__status status--critically">Critically Endangered</span>
+      </div>
+      <div class="lang-cell">
+        <div class="lang-cell__name">Warlpiri</div>
+        <div class="lang-cell__detail">Northern Territory, Australia</div>
+        <span class="lang-cell__status status--revitalizing">Revitalizing</span>
+      </div>
+      <div class="lang-cell">
+        <div class="lang-cell__name">Serrano</div>
+        <div class="lang-cell__detail">California, USA</div>
+        <span class="lang-cell__status status--critically">Critically Endangered</span>
+      </div>
+      <div class="lang-cell">
+        <div class="lang-cell__name">Manx</div>
+        <div class="lang-cell__detail">Isle of Man</div>
+        <span class="lang-cell__status status--revitalizing">Revitalizing</span>
+      </div>
+      <div class="lang-cell">
+        <div class="lang-cell__name">Wampanoag</div>
+        <div class="lang-cell__detail">Massachusetts, USA</div>
+        <span class="lang-cell__status status--revitalizing">Revitalizing</span>
+      </div>
+      <div class="lang-cell">
+        <div class="lang-cell__name">Cherokee</div>
+        <div class="lang-cell__detail">Oklahoma & NC, USA</div>
+        <span class="lang-cell__status status--endangered">Endangered</span>
+      </div>
+      <div class="lang-cell">
+        <div class="lang-cell__name">Coptic</div>
+        <div class="lang-cell__detail">Egypt · Afroasiatic</div>
+        <span class="lang-cell__status status--extinct">Liturgical</span>
+      </div>
+      <div class="lang-cell">
+        <div class="lang-cell__name">Akkadian</div>
+        <div class="lang-cell__detail">Ancient Mesopotamia</div>
+        <span class="lang-cell__status status--extinct">Extinct</span>
+      </div>
+      <div class="lang-cell">
+        <div class="lang-cell__name">W. Aramaic</div>
+        <div class="lang-cell__detail">Syria · Semitic</div>
+        <span class="lang-cell__status status--critically">Critically Endangered</span>
+      </div>
+      <div class="lang-cell">
+        <div class="lang-cell__name">Muscogee</div>
+        <div class="lang-cell__detail">Oklahoma, USA</div>
+        <span class="lang-cell__status status--endangered">Endangered</span>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:2rem;">
+      <a href="resources.html" class="btn btn--forest">Learn About These Languages</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FEATURE SPLIT: Who This Is For ══ -->
+<section>
+  <div class="feature-split">
+    <div class="feature-split__visual">
+      <div class="feature-split__visual-num">01</div>
+      <div class="feature-split__visual-icon">🧑‍🎓</div>
+    </div>
+    <div class="feature-split__content">
+      <span class="eyebrow">Join Us</span>
+      <h2>Who We're Building This For</h2>
+      <p><strong>High school students</strong> passionate about languages, linguistics, native cultures, computational linguistics, or classics — you can research and publish alongside real scholars.</p>
+      <p><strong>Scholars & professors</strong> in linguistics, indigenous studies, or related fields — pair your expertise with our youth-led mission.</p>
+      <p><strong>Native peoples, organizations, & speakers</strong> of the 12 Languages — we need you most of all. Your knowledge is irreplaceable.</p>
+      <a href="about.html" class="btn btn--primary">See Open Positions</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ HOW TO GET INVOLVED ══ -->
+<section class="section" style="background:var(--cream);">
+  <div class="container">
+    <div class="section-header section-header--center fade-up">
+      <span class="eyebrow">Take Action</span>
+      <h2>How to Get Involved</h2>
+      <div class="divider"></div>
+      <p>Want to help save dying cultures and their tongues? There are four ways to join us.</p>
+    </div>
+    <div class="card-grid">
+      <div class="card fade-up">
+        <div class="card__body">
+          <div class="card__icon" style="background:var(--forest);color:var(--gold);font-family:var(--font-serif);font-weight:700;font-size:1.2rem;">01</div>
+          <div class="card__title">Register for a Forum</div>
+          <p class="card__text">Join a Students × Scholar Forum to learn about endangered languages from field professionals — their morphology, phonetics, and paths to preservation.</p>
+        </div>
+        <div class="card__footer">
+          <a href="events.html" class="card__link">View upcoming events →</a>
+        </div>
+      </div>
+      <div class="card fade-up">
+        <div class="card__body">
+          <div class="card__icon" style="background:var(--forest);color:var(--gold);font-family:var(--font-serif);font-weight:700;font-size:1.2rem;">02</div>
+          <div class="card__title">Research & Documentation</div>
+          <p class="card__text">Documentation is the key to long-term preservation. Research and publish with us, building lasting records that will outlive any single speaker.</p>
+        </div>
+        <div class="card__footer">
+          <a href="https://forms.gle/FsWHHQZ4N7CzUd9U7" target="_blank" class="card__link">Apply to research →</a>
+        </div>
+      </div>
+      <div class="card fade-up">
+        <div class="card__body">
+          <div class="card__icon" style="background:var(--forest);color:var(--gold);font-family:var(--font-serif);font-weight:700;font-size:1.2rem;">03</div>
+          <div class="card__title">Join Our Magazine</div>
+          <p class="card__text">Write articles and shorter posts about native groups, languages, achievements, and events. Writing-inclined? This is your home.</p>
+        </div>
+        <div class="card__footer">
+          <a href="https://forms.gle/gR66SaEhDUA8CdTc8" target="_blank" class="card__link">Apply to write →</a>
+        </div>
+      </div>
+      <div class="card fade-up">
+        <div class="card__body">
+          <div class="card__icon" style="background:var(--forest);color:var(--gold);font-family:var(--font-serif);font-weight:700;font-size:1.2rem;">04</div>
+          <div class="card__title">Apply for Leadership</div>
+          <p class="card__text">Take a formal role — from outreach and social media to Vice President of the board. Help steer the organization toward greater impact.</p>
+        </div>
+        <div class="card__footer">
+          <a href="https://forms.gle/3pGccyWoJjhpX7Nr7" target="_blank" class="card__link">Apply for a position →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ STATS BAR ══ -->
+<div class="stats-bar fade-up">
+  <div class="stat-item">
+    <span class="stat-item__num">7,000+</span>
+    <span class="stat-item__label">Languages in the world</span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-item__num">40%</span>
+    <span class="stat-item__label">At risk of disappearing</span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-item__num">1</span>
+    <span class="stat-item__label">Language dies every 2 weeks</span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-item__num">LWI</span>
+    <span class="stat-item__label">Fighting back, one language at a time</span>
+  </div>
+</div>
+
+<!-- ══ FAQ ══ -->
+<section class="section" style="background:var(--parchment);">
+  <div class="container" style="max-width:800px;">
+    <div class="section-header section-header--center fade-up">
+      <span class="eyebrow">Common Questions</span>
+      <h2>Frequently Asked</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="accordion fade-up">
+      <div class="accordion-item">
+        <button class="accordion-btn">
+          Can I get an official position or publish with LWI?
+          <span class="acc-arrow">▾</span>
+        </button>
+        <div class="accordion-body">
+          <p>Yes! LWI actively recruits youth researchers, writers, and leadership members. Students can apply to our research program and work toward publication alongside scholars. All published researchers receive official credit and institutional association with LWI.</p>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-btn">
+          Is the documentation just research papers?
+          <span class="acc-arrow">▾</span>
+        </button>
+        <div class="accordion-body">
+          <p>Not at all. Documentation takes many forms: written linguistic analyses, oral history recordings, vocabulary databases, grammar guides, cultural essays, and magazine articles. We welcome contributors of all skills and backgrounds to produce the kind of documentation that best suits each language.</p>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-btn">
+          How can I support if I don't want to research or document?
+          <span class="acc-arrow">▾</span>
+        </button>
+        <div class="accordion-body">
+          <p>There are many ways to help! You can donate to fund our upcoming conference, share our work on social media, connect us with speakers or scholars, join our newsletter, or take a leadership or outreach role. Every bit of support helps keep a voice alive.</p>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-btn">
+          Why "Lost Worlds"?
+          <span class="acc-arrow">▾</span>
+        </button>
+        <div class="accordion-body">
+          <p>Every language is a world — a unique way of seeing, describing, and making sense of existence. When a language disappears, an entire worldview goes with it. "Lost Worlds" names both the tragedy of language death and our mission: to keep those worlds alive, accessible, and honored for all of posterity.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ NEWSLETTER ══ -->
+<section class="newsletter fade-up">
+  <div class="container">
+    <span class="eyebrow" style="color:var(--muted);">Stay Connected</span>
+    <h2>Join Our News Listing</h2>
+    <p>Whether you're a student, scholar, native speaker, or language enthusiast — stay informed about LWI events, publications, and breakthroughs.</p>
+    <form class="newsletter-form" onsubmit="return false;">
+      <input type="email" placeholder="your@email.com" />
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer class="footer">
+  <div class="footer__inner">
+    <div>
+      <div class="footer__brand-name">Lost Worlds Institute</div>
+      <div class="footer__brand-tag">Youth-Led Language Preservation</div>
+      <p class="footer__brand-desc">A youth-led non-profit set on preserving endangered languages and revitalizing extinct ones through scholarly documentation, research, writing, and more.</p>
+      <div class="footer__social">
+        <a href="https://www.instagram.com/lostworldsinstitute/" target="_blank" title="Instagram">📸</a>
+        <a href="mailto:contact@lostworldsinstitute.org" title="Email">✉️</a>
+      </div>
+    </div>
+    <div class="footer__col">
+      <h4>Pages</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="mission.html">Mission</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="impact.html">Impact</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h4>Get Involved</h4>
+      <ul>
+        <li><a href="https://forms.gle/FsWHHQZ4N7CzUd9U7" target="_blank">Research Program</a></li>
+        <li><a href="https://forms.gle/gR66SaEhDUA8CdTc8" target="_blank">Magazine Program</a></li>
+        <li><a href="https://forms.gle/3pGccyWoJjhpX7Nr7" target="_blank">Leadership Roles</a></li>
+        <li><a href="https://www.lostworldsmag.com" target="_blank">LWI Magazine ↗</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="mailto:contact@lostworldsinstitute.org">contact@lostworldsinstitute.org</a></li>
+        <li><a href="https://www.instagram.com/lostworldsinstitute/" target="_blank">@lostworldsinstitute</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <p class="footer__copy">© 2025 Lost Worlds Institute, LLC. All rights reserved.</p>
+    <p class="footer__contact"><a href="mailto:contact@lostworldsinstitute.org">contact@lostworldsinstitute.org</a></p>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
